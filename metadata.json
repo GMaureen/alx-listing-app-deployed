@@ -1,0 +1,9 @@
+{
+  "name": "Copy of StaySphere - Premium Property Listings",
+  "description": "A high-performance property listing application featuring AI-powered travel assistance, detailed property analytics, and a seamless booking experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
